@@ -8,4 +8,7 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  server: {
+    allowedHosts: ['sb-5r6ofmfg2tuq.vercel.run'],
+  },
 })
