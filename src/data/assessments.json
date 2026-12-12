@@ -1,0 +1,44 @@
+{
+  "skill": "JavaScript",
+  "questions": [
+    {
+      "id": "js-001",
+      "question": "Which keyword declares a block-scoped variable?",
+      "options": [
+        "var",
+        "let",
+        "define",
+        "static"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "Easy",
+      "explanation": "let declares a block-scoped variable."
+    },
+    {
+      "id": "js-002",
+      "question": "What is the output of typeof null?",
+      "options": [
+        "null",
+        "undefined",
+        "object",
+        "number"
+      ],
+      "correctAnswer": 2,
+      "difficulty": "Easy",
+      "explanation": "JavaScript historically returns object for typeof null."
+    },
+    {
+      "id": "js-003",
+      "question": "Which method creates a new array by transforming each element?",
+      "options": [
+        "filter()",
+        "map()",
+        "reduce()",
+        "find()"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "Easy",
+      "explanation": "map() transforms every element and returns a new array."
+    }
+  ]
+}

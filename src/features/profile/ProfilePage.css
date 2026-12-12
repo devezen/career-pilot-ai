@@ -1,0 +1,155 @@
+.profile-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+@media (min-width: 640px) {
+  .profile-banner {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.profile-banner__left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-banner__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-banner__name-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-sub {
+  color: var(--color-on-surface-variant);
+}
+
+.profile-mono-link {
+  color: var(--color-primary);
+  word-break: break-word;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+@media (min-width: 1024px) {
+  .profile-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .profile-col-7 {
+    grid-column: span 7 / span 7;
+  }
+
+  .profile-col-5 {
+    grid-column: span 5 / span 5;
+  }
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.profile-link-btn {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.profile-link-btn:hover {
+  text-decoration: underline;
+}
+
+.profile-repos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-repo-item {
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-container-low);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.profile-repo-name {
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.profile-repo-desc {
+  margin-top: 4px;
+  color: var(--color-on-surface-variant);
+}
+
+.profile-skills-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.profile-resume-box {
+  margin-top: auto;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-outline-variant);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.profile-resume-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.profile-resume-name {
+  font-weight: 700;
+  color: var(--color-on-surface);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profile-status-banner {
+  padding: 12px 16px;
+  border-radius: var(--radius-default);
+  background-color: var(--color-indigo-soft);
+  color: var(--color-on-indigo-soft);
+  font-size: 13px;
+  font-weight: 700;
+}

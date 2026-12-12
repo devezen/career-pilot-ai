@@ -1,0 +1,86 @@
+.cp-progress-track {
+  width: 100%;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-container-highest);
+  overflow: hidden;
+}
+
+.cp-progress-track--sm {
+  height: 8px;
+}
+
+.cp-progress-track--md {
+  height: 10px;
+}
+
+.cp-progress-track--thin {
+  height: 4px;
+  border-radius: 0;
+  background-color: var(--color-surface-container-high);
+}
+
+.cp-progress-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width var(--duration-surface-enter) var(--ease-surface-enter);
+}
+
+.cp-progress-fill--thin {
+  border-radius: 0;
+}
+
+.cp-progress-fill--primary {
+  background-color: var(--color-primary);
+}
+
+.cp-progress-fill--indigo {
+  background-color: var(--color-indigo-accent);
+}
+
+.cp-progress-fill--warning {
+  background-color: var(--color-warning);
+}
+
+.cp-progress-fill--success {
+  background-color: var(--color-success);
+}
+
+.cp-ring {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cp-ring__svg {
+  width: 80px;
+  height: 80px;
+  transform: rotate(-90deg);
+}
+
+.cp-ring__track {
+  fill: none;
+  stroke: var(--color-surface-container-highest);
+  stroke-width: 3.5;
+}
+
+.cp-ring__value {
+  fill: none;
+  stroke: var(--color-primary);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  transition: stroke-dashoffset var(--duration-surface-enter) var(--ease-surface-enter);
+}
+
+.cp-ring__label {
+  position: absolute;
+  font-family: var(--font-headline);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  color: var(--color-primary);
+  font-variant-numeric: tabular-nums;
+}

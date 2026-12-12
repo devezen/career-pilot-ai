@@ -1,0 +1,43 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated()
+        && request.auth.uid == userId;
+    }
+
+    // Student information
+    match /users/{userId} {
+
+      allow read, create, update, delete:
+        if isOwner(userId);
+
+      match /{subcollection}/{documentId} {
+
+        allow read, write: if isOwner(userId);
+      }
+    }
+
+    // Public career information
+    match /roles/{roleId} {
+      allow read: if isAuthenticated();
+      allow write: if false;
+    }
+
+    match /jobs/{jobId} {
+      allow read: if isAuthenticated();
+      allow write: if false;
+    }
+
+    match /questionBanks/{skillId} {
+      allow read: if isAuthenticated();
+      allow write: if false;
+    }
+  }
+}

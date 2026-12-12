@@ -1,0 +1,104 @@
+.cp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: var(--radius-default);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.1px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  transition: background-color var(--duration-state-change) var(--ease-state-change),
+    color var(--duration-state-change) var(--ease-state-change),
+    border-color var(--duration-state-change) var(--ease-state-change),
+    opacity var(--duration-state-change) var(--ease-state-change);
+  white-space: nowrap;
+}
+
+.cp-btn--sm {
+  padding: 6px 12px;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.cp-btn--md {
+  padding: 10px 18px;
+}
+
+.cp-btn--lg {
+  padding: 12px 24px;
+}
+
+.cp-btn--full {
+  width: 100%;
+}
+
+.cp-btn--primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.cp-btn--primary:hover:not(:disabled) {
+  background-color: var(--color-primary-container);
+}
+
+.cp-btn--indigo {
+  background-color: var(--color-indigo-accent);
+  color: var(--color-on-indigo-accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.cp-btn--indigo:hover:not(:disabled) {
+  background-color: var(--color-primary);
+}
+
+.cp-btn--secondary {
+  background-color: var(--color-surface-container-lowest);
+  color: var(--color-on-surface);
+  border-color: var(--color-outline-variant);
+}
+
+.cp-btn--secondary:hover:not(:disabled) {
+  background-color: var(--color-surface-container-low);
+}
+
+.cp-btn--ghost {
+  background-color: transparent;
+  color: var(--color-primary);
+}
+
+.cp-btn--ghost:hover:not(:disabled) {
+  background-color: var(--color-surface-container-low);
+}
+
+.cp-btn--danger {
+  background-color: var(--color-error-container);
+  color: var(--color-on-error-container);
+}
+
+.cp-btn--danger:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.cp-btn--icon {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-container-lowest);
+  color: var(--color-on-surface-variant);
+  border-color: var(--color-outline-variant);
+  position: relative;
+}
+
+.cp-btn--icon:hover:not(:disabled) {
+  background-color: var(--color-surface-container-low);
+}
+
+.cp-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

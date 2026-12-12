@@ -1,0 +1,208 @@
+.onboarding-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+}
+
+.onboarding-header {
+  background-color: var(--color-surface-container-lowest);
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.onboarding-header__inner {
+  max-width: 896px;
+  margin: 0 auto;
+  padding: 0 16px;
+  height: var(--topbar-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .onboarding-header__inner {
+    padding: 0 24px;
+  }
+}
+
+.onboarding-header__right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.onboarding-header__step {
+  color: var(--color-on-surface-variant);
+}
+
+.onboarding-header__skip {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--color-on-surface-variant);
+}
+
+.onboarding-header__skip:hover {
+  color: var(--color-on-surface);
+}
+
+.onboarding-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+@media (min-width: 640px) {
+  .onboarding-main {
+    padding: 32px;
+  }
+}
+
+.onboarding-card {
+  width: 100%;
+  max-width: 768px;
+  background-color: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+@media (min-width: 640px) {
+  .onboarding-card {
+    padding: 40px;
+  }
+}
+
+.onboarding-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.onboarding-intro__sub {
+  color: var(--color-on-surface-variant);
+}
+
+.onboarding-roles {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .onboarding-roles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.onboarding-role {
+  text-align: left;
+  padding: 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-outline-variant);
+  background-color: var(--color-surface-container-lowest);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  transition: background-color var(--duration-state-change) var(--ease-state-change),
+    border-color var(--duration-state-change) var(--ease-state-change);
+}
+
+.onboarding-role:hover {
+  background-color: var(--color-surface-container-low);
+}
+
+.onboarding-role--selected {
+  border: 2px solid var(--color-indigo-accent);
+  background-color: var(--color-indigo-soft);
+}
+
+.onboarding-role--selected:hover {
+  background-color: var(--color-indigo-soft);
+}
+
+.onboarding-role__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.onboarding-role--selected .onboarding-role__title {
+  color: var(--color-on-indigo-soft);
+}
+
+.onboarding-role__desc {
+  color: var(--color-on-surface-variant);
+}
+
+.onboarding-role--selected .onboarding-role__desc {
+  color: var(--color-on-indigo-soft);
+}
+
+.onboarding-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-outline-variant);
+}
+
+@media (min-width: 640px) {
+  .onboarding-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .onboarding-details__full {
+    grid-column: span 2 / span 2;
+  }
+}
+
+.onboarding-github-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .onboarding-github-row {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.onboarding-github-input {
+  flex: 1;
+}
+
+.onboarding-github-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-radius: var(--radius-default);
+  background-color: var(--color-success-container);
+  color: var(--color-on-success-container);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.onboarding-actions {
+  padding-top: 16px;
+  border-top: 1px solid var(--color-outline-variant);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}

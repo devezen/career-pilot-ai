@@ -1,0 +1,261 @@
+.dash-kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .dash-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.dash-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dash-card-sub {
+  color: var(--color-on-surface-variant);
+}
+
+.dash-readiness-body {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dash-readiness-text strong {
+  color: var(--color-on-surface);
+}
+
+.dash-role-meta {
+  margin-top: 4px;
+  color: var(--color-on-surface-variant);
+}
+
+.dash-role-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.dash-streak-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dash-streak-days {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-top: 4px;
+}
+
+.dash-streak-day {
+  flex: 1;
+  text-align: center;
+}
+
+.dash-streak-bar {
+  display: block;
+  height: 8px;
+  border-radius: var(--radius-full);
+  margin-bottom: 4px;
+  background-color: var(--color-surface-container-highest);
+}
+
+.dash-streak-bar--primary {
+  background-color: var(--color-primary);
+}
+
+.dash-streak-bar--accent {
+  background-color: var(--color-indigo-accent);
+}
+
+/* Middle & Bottom 12-col Rows */
+.dash-grid-12 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+@media (min-width: 1024px) {
+  .dash-grid-12 {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .dash-col-7 {
+    grid-column: span 7 / span 7;
+  }
+
+  .dash-col-5 {
+    grid-column: span 5 / span 5;
+  }
+
+  .dash-col-6 {
+    grid-column: span 6 / span 6;
+  }
+}
+
+.dash-card-stack {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  height: 100%;
+}
+
+.dash-card-stack--sm {
+  gap: 16px;
+}
+
+.dash-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Skill Gap Bars */
+.dash-skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dash-skill__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.dash-skill__name {
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.dash-skill__score--success {
+  color: var(--color-success);
+  font-weight: 700;
+}
+
+.dash-skill__score--near {
+  color: var(--color-on-surface-variant);
+}
+
+.dash-skill__score--gap {
+  color: var(--color-warning);
+  font-weight: 700;
+}
+
+/* Today's Tasks */
+.dash-tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dash-task {
+  padding: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-outline-variant);
+  background-color: var(--color-surface-container-lowest);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  transition: background-color var(--duration-state-change) var(--ease-state-change);
+}
+
+.dash-task:hover {
+  background-color: var(--color-surface-container-low);
+}
+
+.dash-task--done {
+  border-color: transparent;
+  background-color: var(--color-surface-container-low);
+}
+
+.dash-task__checkbox {
+  margin-top: 2px;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.dash-task__body {
+  flex: 1;
+}
+
+.dash-task__title {
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.dash-task__title--done {
+  font-weight: 400;
+  color: var(--color-on-surface-variant);
+  text-decoration: line-through;
+}
+
+.dash-task__meta {
+  color: var(--color-on-surface-variant);
+}
+
+.dash-task__meta--highlight {
+  color: var(--color-indigo-accent);
+}
+
+/* Weekly Activity Chart */
+.dash-chart-wrap {
+  width: 100%;
+  height: 205px;
+}
+
+/* Assessment Performance */
+.dash-link {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.dash-link:hover {
+  text-decoration: underline;
+}
+
+.dash-assessments-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.dash-assessment-row {
+  padding: 12px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.dash-assessment-row:last-child {
+  border-bottom: 0;
+}
+
+.dash-assessment-title {
+  font-weight: 700;
+  color: var(--color-on-surface);
+}

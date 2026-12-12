@@ -1,0 +1,59 @@
+[
+  {
+    "id": "job-001",
+    "company": "TechNova",
+    "title": "Frontend Developer Intern",
+    "type": "Internship",
+    "location": "Bangalore",
+    "requiredSkills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "preferredSkills": [
+      "Git",
+      "TypeScript"
+    ],
+    "experience": "Fresher",
+    "description": "Develop responsive frontend applications."
+  },
+  {
+    "id": "job-002",
+    "company": "DataSphere",
+    "title": "Python Developer Intern",
+    "type": "Internship",
+    "location": "Remote",
+    "requiredSkills": [
+      "Python",
+      "SQL",
+      "REST APIs"
+    ],
+    "preferredSkills": [
+      "Flask",
+      "Machine Learning"
+    ],
+    "experience": "Fresher",
+    "description": "Work on Python-based applications and APIs."
+  },
+  {
+    "id": "job-003",
+    "company": "CloudWorks",
+    "title": "Full Stack Developer",
+    "type": "Entry Level",
+    "location": "Bangalore",
+    "requiredSkills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "preferredSkills": [
+      "MongoDB",
+      "Git"
+    ],
+    "experience": "0-1 Years",
+    "description": "Build and maintain full-stack web applications."
+  }
+]

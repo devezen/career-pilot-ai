@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in or Create Account — CareerPilot AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'indigo-accent': '#4F46E5',
+        'on-indigo-accent': '#FFFFFF',
+        'indigo-soft': '#EEF2FF',
+        'on-indigo-soft': '#312E81',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004369',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#005B8D',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5D5B7D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DAD6FE',
+        'light-on-secondary-container': '#2F2D4C',
+        'light-tertiary': '#633300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#844703',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D8D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FE',
+        'light-surface-container': '#ECEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DDE3EC',
+        'light-on-surface-variant': '#41474F',
+        'light-outline': '#717880',
+        'light-outline-variant': '#C0C7D0',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#EFF0FC',
+        'light-inverse-primary': '#95CCFF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#95CCFF',
+        'dark-on-primary': '#003352',
+        'dark-primary-container': '#005B8D',
+        'dark-on-primary-container': '#A1D1FF',
+        'dark-secondary': '#C6C2EA',
+        'dark-on-secondary': '#2F2D4C',
+        'dark-secondary-container': '#4A4869',
+        'dark-on-secondary-container': '#E3DFFF',
+        'dark-tertiary': '#FFB77C',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#844703',
+        'dark-on-tertiary-container': '#FFBF8D',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#363942',
+        'dark-surface-container-lowest': '#0B0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F28',
+        'dark-surface-container-high': '#272A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#41474F',
+        'dark-on-surface-variant': '#C0C7D0',
+        'dark-outline': '#8B919A',
+        'dark-outline-variant': '#41474F',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#156395',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Mulish"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-sm': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-sm-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700;800&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] grid grid-cols-1 lg:grid-cols-12" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Left Value Panel -->
+    <aside class="lg:col-span-5 bg-light-surface-container-low border-b lg:border-b-0 lg:border-r border-light-outline-variant p-8 lg:p-12 flex flex-col justify-between gap-8">
+      <a href="#" class="flex items-center gap-2.5 self-start">
+        <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">explore</span>
+        </span>
+        <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">CareerPilot AI</span>
+      </a>
+
+      <div class="flex flex-col gap-6 max-w-md">
+        <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+          Your personalized path from campus projects to engineering offers.
+        </h1>
+        <p class="text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+          Benchmark your skills, audit your GitHub repositories, and get daily AI coaching tailored to your target role.
+        </p>
+
+        <div class="flex flex-col gap-4 pt-2">
+          <div class="p-4 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-3">
+            <span class="material-symbols-outlined text-indigo-accent text-[20px] mt-0.5" aria-hidden="true">verified</span>
+            <div>
+              <p class="text-label-lg text-light-on-surface" data-design-text-token="label-lg">Calibrated Readiness Score</p>
+              <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Know exactly where you stand against real internship and new-grad rubrics.</p>
+            </div>
+          </div>
+          <div class="p-4 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-3">
+            <span class="material-symbols-outlined text-light-primary text-[20px] mt-0.5" aria-hidden="true">code</span>
+            <div>
+              <p class="text-label-lg text-light-on-surface" data-design-text-token="label-lg">Instant GitHub Repo Insights</p>
+              <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Actionable feedback on code structure, tests, and documentation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+        Trusted by students at 140+ universities.
+      </p>
+    </aside>
+
+    <!-- Right Auth Card -->
+    <main class="lg:col-span-7 flex items-center justify-center p-6 sm:p-10 lg:p-16">
+      <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-6 sm:p-8 shadow-sm flex flex-col gap-6">
+        <!-- Segmented Tab Switcher -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+          <div role="tablist" aria-label="Authentication mode" class="grid grid-cols-2 border-b border-light-outline-variant">
+            <button role="tab" id="tab-signin" aria-selected="true" aria-controls="panel-signin" tabindex="0" onclick="switchAuthTab(&#39;signin&#39;)" class="pb-3 border-b-2 border-light-primary text-light-primary font-body text-label-lg text-center focus-visible:outline-none">
+              <span data-design-text-token="label-lg">Sign in</span>
+            </button>
+            <button role="tab" id="tab-signup" aria-selected="false" aria-controls="panel-signup" tabindex="-1" onclick="switchAuthTab(&#39;signup&#39;)" class="pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg text-center focus-visible:outline-none">
+              <span data-design-text-token="label-lg">Create account</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Social OAuth -->
+        <div class="grid grid-cols-2 gap-3">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">terminal</span>
+            <span data-design-text-token="label-lg">GitHub</span>
+          </button>
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_circle</span>
+            <span data-design-text-token="label-lg">Google</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="h-px flex-1 bg-light-outline-variant"></div>
+          <span class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">or continue with university email</span>
+          <div class="h-px flex-1 bg-light-outline-variant"></div>
+        </div>
+
+        <!-- Sign In Panel -->
+        <form id="panel-signin" role="tabpanel" aria-labelledby="tab-signin" class="flex flex-col gap-4">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span class="text-label-md text-light-on-surface" data-design-text-token="label-md">University email</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-light-outline text-[18px] absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
+              <input type="email" value="maya.lin@berkeley.edu" placeholder="you@university.edu" inputmode="email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-indigo-accent focus:outline-none focus:ring-2 focus:ring-indigo-soft">
+            </div>
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-label-md text-light-on-surface" data-design-text-token="label-md">Password</span>
+              <a href="#" class="text-label-md text-light-primary hover:underline" data-design-text-token="label-md">Forgot password?</a>
+            </div>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-light-outline text-[18px] absolute left-3.5 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="signin-password" type="password" value="••••••••••••" autocomplete="current-password" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-10 py-2.5 text-body-md text-light-on-surface focus:border-indigo-accent focus:outline-none focus:ring-2 focus:ring-indigo-soft">
+              <button type="button" onclick="togglePassword(&#39;signin-password&#39;)" aria-label="Toggle password visibility" class="absolute right-3 text-light-outline hover:text-light-on-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="mt-2 w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Sign in to CareerPilot</span>
+          </button>
+        </form>
+
+        <!-- Sign Up Panel -->
+        <form id="panel-signup" role="tabpanel" aria-labelledby="tab-signup" hidden class="flex flex-col gap-4">
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span class="text-label-md text-light-on-surface" data-design-text-token="label-md">Full name</span>
+            <input type="text" placeholder="Maya Lin" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-indigo-accent focus:outline-none focus:ring-2 focus:ring-indigo-soft">
+          </label>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span class="text-label-md text-light-on-surface" data-design-text-token="label-md">University email</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-light-outline text-[18px] absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
+              <input type="email" placeholder="maya.lin@berkeley.edu" inputmode="email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-indigo-accent focus:outline-none focus:ring-2 focus:ring-indigo-soft">
+            </div>
+            <span class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Use your .edu email to unlock free student assessments.</span>
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-1.5">
+            <span class="text-label-md text-light-on-surface" data-design-text-token="label-md">Create password</span>
+            <input type="password" placeholder="At least 8 characters" autocomplete="new-password" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-indigo-accent focus:outline-none focus:ring-2 focus:ring-indigo-soft">
+          </label>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="mt-2 w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg shadow-sm hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Create Student Account</span>
+          </button>
+        </form>
+
+        <p class="text-body-sm text-light-on-surface-variant text-center" data-design-text-token="body-sm">
+          By continuing, you agree to CareerPilot AI&#39;s Terms of Service and Privacy Policy.
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function switchAuthTab(mode) {
+      const signinTab = document.getElementById('tab-signin');
+      const signupTab = document.getElementById('tab-signup');
+      const signinPanel = document.getElementById('panel-signin');
+      const signupPanel = document.getElementById('panel-signup');
+      const isSignin = mode === 'signin';
+
+      signinTab.setAttribute('aria-selected', String(isSignin));
+      signupTab.setAttribute('aria-selected', String(!isSignin));
+      signinTab.className = isSignin
+        ? 'pb-3 border-b-2 border-light-primary text-light-primary font-body text-label-lg text-center focus-visible:outline-none'
+        : 'pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg text-center focus-visible:outline-none';
+      signupTab.className = !isSignin
+        ? 'pb-3 border-b-2 border-light-primary text-light-primary font-body text-label-lg text-center focus-visible:outline-none'
+        : 'pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg text-center focus-visible:outline-none';
+
+      signinPanel.hidden = !isSignin;
+      signupPanel.hidden = isSignin;
+    }
+
+    function togglePassword(id) {
+      const input = document.getElementById(id);
+      if (input) input.type = input.type === 'password' ? 'text' : 'password';
+    }
+  </script>
+
+
+</body></html>

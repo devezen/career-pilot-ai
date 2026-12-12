@@ -1,0 +1,61 @@
+.cp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cp-badge--pill-lg {
+  padding: 6px 12px;
+}
+
+.cp-badge--tag {
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.3px;
+}
+
+.cp-badge--indigo {
+  background-color: var(--color-indigo-soft);
+  color: var(--color-on-indigo-soft);
+}
+
+.cp-badge--success {
+  background-color: var(--color-success-container);
+  color: var(--color-on-success-container);
+}
+
+.cp-badge--warning {
+  background-color: var(--color-warning-container);
+  color: var(--color-on-warning-container);
+}
+
+.cp-badge--error {
+  background-color: var(--color-error-container);
+  color: var(--color-on-error-container);
+}
+
+.cp-badge--neutral {
+  background-color: var(--color-surface-container-low);
+  color: var(--color-on-surface-variant);
+}
+
+.cp-badge--neutral-dark {
+  background-color: var(--color-surface-container-low);
+  color: var(--color-on-surface);
+}
+
+.cp-badge--primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}

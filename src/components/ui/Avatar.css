@@ -1,0 +1,41 @@
+.cp-avatar {
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: 1px solid var(--color-outline-variant);
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-indigo-soft);
+  color: var(--color-on-indigo-soft);
+  font-family: var(--font-headline);
+  font-weight: 700;
+}
+
+.cp-avatar--square {
+  border-radius: var(--radius-default);
+}
+
+.cp-avatar--sm {
+  width: 32px;
+  height: 32px;
+  font-size: 12px;
+}
+
+.cp-avatar--md {
+  width: 36px;
+  height: 36px;
+  font-size: 13px;
+}
+
+.cp-avatar--lg {
+  width: 40px;
+  height: 40px;
+  font-size: 14px;
+}
+
+.cp-avatar--xl {
+  width: 80px;
+  height: 80px;
+  font-size: 24px;
+}

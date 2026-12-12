@@ -1,0 +1,65 @@
+[
+  {
+    "id": "frontend-developer",
+    "title": "Frontend Developer",
+    "description": "Build responsive and interactive web applications.",
+    "requiredSkills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Git"
+    ]
+  },
+  {
+    "id": "backend-developer",
+    "title": "Backend Developer",
+    "description": "Build server-side applications and APIs.",
+    "requiredSkills": [
+      "JavaScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST APIs"
+    ]
+  },
+  {
+    "id": "fullstack-developer",
+    "title": "Full Stack Developer",
+    "description": "Develop frontend and backend applications.",
+    "requiredSkills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Git"
+    ]
+  },
+  {
+    "id": "aiml-engineer",
+    "title": "AI/ML Engineer",
+    "description": "Develop intelligent applications using AI and machine learning.",
+    "requiredSkills": [
+      "Python",
+      "Machine Learning",
+      "NumPy",
+      "Pandas",
+      "TensorFlow",
+      "SQL"
+    ]
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "description": "Analyze data and generate business insights.",
+    "requiredSkills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Statistics"
+    ]
+  }
+]
